@@ -2820,6 +2820,33 @@ body:not(.wb-ready) #cbar{visibility:hidden}
 
 
 
+/* ===== legacy gap -> margins (Chrome 37 has no flex gap) ===== */
+html.wb-legacy .bar>*+*{margin-left:2px}
+html.wb-legacy #topl>*+*{margin-left:8px}
+html.wb-legacy #topr>*+*{margin-left:4px}
+html.wb-legacy #float>*+*{margin-left:4px}
+html.wb-legacy #float .row>*+*{margin-left:2px}
+html.wb-legacy .th .acts>*+*{margin-left:2px}
+html.wb-legacy #spotc>*+*{margin-left:16px}
+html.wb-legacy #botwrap>*+*{margin-left:8px}
+html.wb-legacy #autobar>*+*{margin-left:12px}
+html.wb-legacy #autobar>*{margin-bottom:12px}
+html.wb-legacy .ordchip>*+*{margin-left:8px}
+html.wb-legacy #favbar>*+*{margin-left:4px}
+html.wb-legacy #pgfix>*+*{margin-left:0px}
+html.wb-legacy #tabbar>*+*{margin-left:3px}
+html.wb-legacy .tbtab>*+*{margin-left:6px}
+html.wb-legacy .sw2 nav>*+*{margin-top:4px}
+html.wb-legacy .sw2 .card label>*+*{margin-left:10px}
+html.wb-legacy .sw2 .card label > span[style*="nowrap"]>*+*{margin-left:6px}
+html.wb-legacy .sw2 .row2>*+*{margin-left:10px}
+html.wb-legacy .wnrow>*+*{margin-left:10px}
+html.wb-legacy .sw2 .chips>*+*{margin-left:2px}
+html.wb-legacy #sugDlg .sugRow>*+*{margin-left:10px}
+html.wb-legacy #sugDlg .sugRow>*{margin-bottom:10px}
+html.wb-legacy #wbSplash>*+*{margin-top:14px}
+html.wb-legacy #wbSplash .wbs-dots>*+*{margin-left:8px}
+
 /* ===== WB legacy (Chrome 37-39) fallbacks — active only with html.wb-legacy ===== */
 html.wb-legacy .pengrid{display:flex;flex-wrap:wrap;justify-content:space-between}
 html.wb-legacy .pengrid>*{flex:0 0 calc((100% - 12px)/3);max-width:calc((100% - 12px)/3)}
